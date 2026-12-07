@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-10-14T17:17:37.991Z",
+  "generatedAt": "2026-12-07T16:28:16.058Z",
   "entries": {
     "thibmonier/sylius-admin-order-creation-plugin": {
-      "fetchedAt": "2026-10-14T17:17:22.587Z",
+      "fetchedAt": "2026-12-07T16:28:01.707Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T11:21:52.000Z",
+        "pushedAt": "2026-11-27T06:52:27.000Z",
         "latestRelease": {
-          "tag": "v1.0.0",
-          "publishedAt": "2026-10-11T17:38:27.000Z"
+          "tag": "v1.1.0",
+          "publishedAt": "2026-10-22T00:59:10.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 191,
-        "downloadsMonthly": 191,
-        "latestVersion": "v1.0.0"
+        "downloadsTotal": 3076,
+        "downloadsMonthly": 1061,
+        "latestVersion": "v1.1.0"
       }
     },
     "thibmonier/sylius-agentic-feeds-plugin": {
-      "fetchedAt": "2026-10-14T17:17:23.451Z",
+      "fetchedAt": "2026-12-07T16:28:02.656Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T12:30:41.000Z",
+        "pushedAt": "2026-11-27T06:52:20.000Z",
         "latestRelease": {
           "tag": "v1.0.0",
           "publishedAt": "2026-10-13T05:53:28.000Z"
@@ -29,295 +29,295 @@
       }
     },
     "thibmonier/sylius-ai-catalog-copilot-plugin": {
-      "fetchedAt": "2026-10-14T17:17:24.050Z",
+      "fetchedAt": "2026-12-07T16:28:03.071Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T11:21:29.000Z",
+        "pushedAt": "2026-11-27T06:52:13.000Z",
         "latestRelease": {
-          "tag": "v1.0.0",
-          "publishedAt": "2026-10-11T17:59:59.000Z"
+          "tag": "v1.1.0",
+          "publishedAt": "2026-11-10T21:00:09.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 1,
-        "downloadsMonthly": 1,
-        "latestVersion": "v1.0.0"
+        "downloadsTotal": 2205,
+        "downloadsMonthly": 862,
+        "latestVersion": "v1.1.0"
       }
     },
     "thibmonier/sylius-audit-log-plugin": {
-      "fetchedAt": "2026-10-14T17:17:24.658Z",
+      "fetchedAt": "2026-12-07T16:28:03.773Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T09:04:01.000Z",
+        "pushedAt": "2026-11-27T06:52:06.000Z",
         "latestRelease": {
           "tag": "v1.0.0",
           "publishedAt": "2026-10-11T07:38:09.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 53,
-        "downloadsMonthly": 53,
+        "downloadsTotal": 2619,
+        "downloadsMonthly": 948,
         "latestVersion": "v1.0.0"
       }
     },
     "thibmonier/sylius-b2b-mcp-plugin": {
-      "fetchedAt": "2026-10-14T17:17:25.283Z",
+      "fetchedAt": "2026-12-07T16:28:04.418Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T09:04:08.000Z",
+        "pushedAt": "2026-11-29T14:55:51.000Z",
         "latestRelease": {
-          "tag": "v1.1.0",
-          "publishedAt": "2026-10-13T05:35:04.000Z"
+          "tag": "v1.2.3",
+          "publishedAt": "2026-10-24T10:03:23.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 2,
-        "downloadsMonthly": 2,
-        "latestVersion": "v1.1.0"
+        "downloadsTotal": 2283,
+        "downloadsMonthly": 859,
+        "latestVersion": "v1.2.3"
       }
     },
     "thibmonier/sylius-bulk-actions-plugin": {
-      "fetchedAt": "2026-10-14T17:17:25.928Z",
+      "fetchedAt": "2026-12-07T16:28:05.023Z",
       "github": {
-        "stars": 0,
-        "pushedAt": "2026-10-14T12:30:47.000Z",
+        "stars": 3,
+        "pushedAt": "2026-11-28T08:57:54.000Z",
         "latestRelease": {
           "tag": "v1.0.0",
           "publishedAt": "2026-10-11T07:32:22.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 1,
-        "downloadsMonthly": 1,
+        "downloadsTotal": 2513,
+        "downloadsMonthly": 1188,
         "latestVersion": "v1.0.0"
       }
     },
     "thibmonier/sylius-command-palette-plugin": {
-      "fetchedAt": "2026-10-14T17:17:27.610Z",
+      "fetchedAt": "2026-12-07T16:28:05.682Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T11:21:34.000Z",
+        "pushedAt": "2026-11-27T06:44:56.000Z",
         "latestRelease": {
-          "tag": "v1.0.0",
-          "publishedAt": "2026-10-10T19:39:33.000Z"
+          "tag": "v1.1.0",
+          "publishedAt": "2026-10-21T13:00:49.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 1,
-        "downloadsMonthly": 1,
-        "latestVersion": "v1.0.0"
+        "downloadsTotal": 2330,
+        "downloadsMonthly": 990,
+        "latestVersion": "v1.1.0"
       }
     },
     "thibmonier/sylius-company-accounts-plugin": {
-      "fetchedAt": "2026-10-14T17:17:28.168Z",
+      "fetchedAt": "2026-12-07T16:28:06.288Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T09:04:18.000Z",
+        "pushedAt": "2026-11-27T06:44:49.000Z",
         "latestRelease": {
-          "tag": "v1.1.0",
-          "publishedAt": "2026-10-12T20:06:59.000Z"
+          "tag": "v1.3.0",
+          "publishedAt": "2026-10-22T01:08:37.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 162,
-        "downloadsMonthly": 162,
-        "latestVersion": "v1.1.0"
+        "downloadsTotal": 6726,
+        "downloadsMonthly": 1609,
+        "latestVersion": "v1.3.0"
       }
     },
     "thibmonier/sylius-container-fill-plugin": {
-      "fetchedAt": "2026-10-14T17:17:28.906Z",
+      "fetchedAt": "2026-12-07T16:28:07.096Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T09:04:23.000Z",
+        "pushedAt": "2026-11-27T06:44:18.000Z",
         "latestRelease": {
-          "tag": "v1.1.0",
-          "publishedAt": "2026-10-13T05:49:50.000Z"
+          "tag": "v1.1.1",
+          "publishedAt": "2026-10-16T13:41:54.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 2,
-        "downloadsMonthly": 2,
-        "latestVersion": "v1.1.0"
+        "downloadsTotal": 2054,
+        "downloadsMonthly": 835,
+        "latestVersion": "v1.1.1"
       }
     },
     "thibmonier/sylius-facturx-plugin": {
-      "fetchedAt": "2026-10-14T17:17:29.531Z",
+      "fetchedAt": "2026-12-07T16:28:07.841Z",
       "github": {
         "stars": 1,
-        "pushedAt": "2026-10-14T11:21:57.000Z",
+        "pushedAt": "2026-12-04T06:42:56.000Z",
         "latestRelease": {
-          "tag": "v1.1.0",
-          "publishedAt": "2026-10-12T06:32:39.000Z"
+          "tag": "v1.2.1",
+          "publishedAt": "2026-11-13T21:07:24.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 87,
-        "downloadsMonthly": 87,
-        "latestVersion": "v1.1.0"
+        "downloadsTotal": 3120,
+        "downloadsMonthly": 1287,
+        "latestVersion": "v1.2.1"
       }
     },
     "thibmonier/sylius-gpsr-plugin": {
-      "fetchedAt": "2026-10-14T17:17:30.125Z",
+      "fetchedAt": "2026-12-07T16:28:08.575Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T09:04:34.000Z",
+        "pushedAt": "2026-11-27T06:45:50.000Z",
         "latestRelease": {
           "tag": "v1.0.0",
           "publishedAt": "2026-10-10T18:03:17.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 1,
-        "downloadsMonthly": 1,
+        "downloadsTotal": 2184,
+        "downloadsMonthly": 859,
         "latestVersion": "v1.0.0"
       }
     },
     "thibmonier/sylius-order-hold-plugin": {
-      "fetchedAt": "2026-10-14T17:17:30.798Z",
+      "fetchedAt": "2026-12-07T16:28:09.287Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T09:04:40.000Z",
+        "pushedAt": "2026-11-27T06:43:24.000Z",
         "latestRelease": {
           "tag": "v1.0.0",
           "publishedAt": "2026-10-12T14:52:15.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 353,
-        "downloadsMonthly": 353,
+        "downloadsTotal": 4500,
+        "downloadsMonthly": 1319,
         "latestVersion": "v1.0.0"
       }
     },
     "thibmonier/sylius-purchase-approval-plugin": {
-      "fetchedAt": "2026-10-14T17:17:31.455Z",
+      "fetchedAt": "2026-12-07T16:28:09.992Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T09:04:48.000Z",
+        "pushedAt": "2026-12-07T02:36:08.000Z",
         "latestRelease": {
-          "tag": "v1.1.0",
-          "publishedAt": "2026-10-13T05:28:08.000Z"
+          "tag": "v1.5.0",
+          "publishedAt": "2026-11-28T09:07:56.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 55,
-        "downloadsMonthly": 55,
-        "latestVersion": "v1.1.0"
+        "downloadsTotal": 3051,
+        "downloadsMonthly": 997,
+        "latestVersion": "v1.5.0"
       }
     },
     "thibmonier/sylius-quick-order-plugin": {
-      "fetchedAt": "2026-10-14T17:17:32.019Z",
+      "fetchedAt": "2026-12-07T16:28:10.717Z",
       "github": {
         "stars": 1,
-        "pushedAt": "2026-10-14T11:21:40.000Z",
+        "pushedAt": "2026-11-27T06:41:23.000Z",
         "latestRelease": {
-          "tag": "v1.1.0",
-          "publishedAt": "2026-10-12T13:31:10.000Z"
+          "tag": "v1.3.0",
+          "publishedAt": "2026-10-21T13:00:45.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 163,
-        "downloadsMonthly": 163,
-        "latestVersion": "v1.1.0"
+        "downloadsTotal": 2808,
+        "downloadsMonthly": 981,
+        "latestVersion": "v1.3.0"
       }
     },
     "thibmonier/sylius-quote-request-plugin": {
-      "fetchedAt": "2026-10-14T17:17:32.633Z",
+      "fetchedAt": "2026-12-07T16:28:11.463Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T11:21:46.000Z",
+        "pushedAt": "2026-11-27T06:41:09.000Z",
         "latestRelease": {
-          "tag": "v1.0.0",
-          "publishedAt": "2026-10-12T01:31:17.000Z"
+          "tag": "v1.1.0",
+          "publishedAt": "2026-10-21T13:00:41.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 69,
-        "downloadsMonthly": 69,
-        "latestVersion": "v1.0.0"
+        "downloadsTotal": 2508,
+        "downloadsMonthly": 927,
+        "latestVersion": "v1.1.0"
       }
     },
     "thibmonier/sylius-tier-pricing-plugin": {
-      "fetchedAt": "2026-10-14T17:17:33.261Z",
+      "fetchedAt": "2026-12-07T16:28:12.100Z",
       "github": {
         "stars": 1,
-        "pushedAt": "2026-10-14T09:04:59.000Z",
+        "pushedAt": "2026-11-27T06:40:47.000Z",
         "latestRelease": {
           "tag": "v1.1.0",
           "publishedAt": "2026-10-12T17:27:22.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 2,
-        "downloadsMonthly": 2,
+        "downloadsTotal": 2053,
+        "downloadsMonthly": 836,
         "latestVersion": "v1.1.0"
       }
     },
     "thibmonier/sylius-timeline-plugin": {
-      "fetchedAt": "2026-10-14T17:17:33.848Z",
+      "fetchedAt": "2026-12-07T16:28:12.721Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T12:50:25.000Z",
+        "pushedAt": "2026-11-27T06:40:35.000Z",
         "latestRelease": {
           "tag": "v1.0.0",
           "publishedAt": "2026-10-10T19:22:52.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 1,
-        "downloadsMonthly": 1,
+        "downloadsTotal": 2184,
+        "downloadsMonthly": 859,
         "latestVersion": "v1.0.0"
       }
     },
     "thibmonier/sylius-trade-credit-plugin": {
-      "fetchedAt": "2026-10-14T17:17:34.666Z",
+      "fetchedAt": "2026-12-07T16:28:13.378Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T09:05:04.000Z",
+        "pushedAt": "2026-11-28T09:08:00.000Z",
         "latestRelease": {
-          "tag": "v1.1.0",
-          "publishedAt": "2026-10-12T17:27:27.000Z"
+          "tag": "v1.2.0",
+          "publishedAt": "2026-11-28T09:08:01.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 77,
-        "downloadsMonthly": 77,
-        "latestVersion": "v1.1.0"
+        "downloadsTotal": 2898,
+        "downloadsMonthly": 996,
+        "latestVersion": "v1.2.0"
       }
     },
     "thibmonier/sylius-webhook-outbox-plugin": {
-      "fetchedAt": "2026-10-14T17:17:35.284Z",
+      "fetchedAt": "2026-12-07T16:28:14.042Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T09:17:10.000Z",
+        "pushedAt": "2026-12-06T19:12:45.000Z",
         "latestRelease": {
-          "tag": "v1.0.0",
-          "publishedAt": "2026-10-11T18:16:38.000Z"
+          "tag": "v1.1.0",
+          "publishedAt": "2026-11-28T09:07:49.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 222,
-        "downloadsMonthly": 222,
-        "latestVersion": "v1.0.0"
+        "downloadsTotal": 3458,
+        "downloadsMonthly": 1145,
+        "latestVersion": "v1.1.0"
       }
     },
     "thibmonier/sylius-withdrawal-plugin": {
-      "fetchedAt": "2026-10-14T17:17:35.819Z",
+      "fetchedAt": "2026-12-07T16:28:14.754Z",
       "github": {
         "stars": 0,
-        "pushedAt": "2026-10-14T11:21:22.000Z",
+        "pushedAt": "2026-11-27T06:39:36.000Z",
         "latestRelease": {
           "tag": "v1.0.0",
           "publishedAt": "2026-10-10T16:11:35.000Z"
         }
       },
       "packagist": {
-        "downloadsTotal": 1,
-        "downloadsMonthly": 1,
+        "downloadsTotal": 2055,
+        "downloadsMonthly": 838,
         "latestVersion": "v1.0.0"
       }
     },
     "thibmonier/tailsfadmin": {
-      "fetchedAt": "2026-10-14T17:17:37.359Z",
+      "fetchedAt": "2026-12-07T16:28:15.420Z",
       "github": {
         "stars": 0,
         "pushedAt": "2026-09-14T06:50:11.000Z",
@@ -327,8 +327,8 @@
         }
       },
       "packagist": {
-        "downloadsTotal": 230,
-        "downloadsMonthly": 46,
+        "downloadsTotal": 1256,
+        "downloadsMonthly": 1026,
         "latestVersion": "v1.6.2"
       }
     }
